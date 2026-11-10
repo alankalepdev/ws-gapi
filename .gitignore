@@ -1,0 +1,10 @@
+# node_modules (si en algún momento instalas dependencias)
+node_modules/
+assets/fichas-tecnicas/
+**/.DS_Store
+
+# Dependencias PHP (Composer) y credenciales de correo
+vendor/
+config/mail.php
+*.pdf
+*.zip

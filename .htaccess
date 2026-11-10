@@ -1,0 +1,40 @@
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+
+	# Dominio canónico: https://gapi.mx (sin www). Solo aplica al dominio
+	# real para no afectar entornos locales.
+	RewriteCond %{HTTP_HOST} ^(www\.)?gapi\.mx$ [NC]
+	RewriteCond %{HTTPS} off
+	RewriteCond %{HTTP:X-Forwarded-Proto} !https
+	RewriteRule ^ https://gapi.mx%{REQUEST_URI} [R=301,L]
+
+	RewriteCond %{HTTP_HOST} ^www\.gapi\.mx$ [NC]
+	RewriteRule ^ https://gapi.mx%{REQUEST_URI} [R=301,L]
+
+	# /index.php → / (evita la URL duplicada de la portada)
+	RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+	RewriteRule ^index\.php$ / [R=301,L]
+
+	# Sitemap con URL estándar: /sitemap.xml → sitemap.php
+	RewriteRule ^sitemap\.xml$ sitemap.php [L]
+</IfModule>
+
+# Caché de imágenes y recursos estáticos
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresByType image/webp "access plus 1 month"
+	ExpiresByType image/png "access plus 1 month"
+	ExpiresByType text/css "access plus 1 week"
+	ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+
+# Bloquear acceso directo a configuración (credenciales SMTP) y helpers
+<IfModule mod_authz_core.c>
+	<FilesMatch "^(mail|mail\.example|site)\.php$">
+		Require all denied
+	</FilesMatch>
+	# Dependencias y documentación interna
+	<FilesMatch "^(composer\.(json|lock)|.*\.md)$">
+		Require all denied
+	</FilesMatch>
+</IfModule>

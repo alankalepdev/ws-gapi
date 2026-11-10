@@ -1,0 +1,30 @@
+# GAPI – Comercializadora de Equipos Automáticos
+
+> Comercializadora de Equipos Automáticos GAPI, S.A. de C.V. es Distribuidor Oficial FESTO en México: cilindros neumáticos, electroválvulas, preparación de aire, vacío, sensores y ejes eléctricos, con asesoría técnica y envíos a todo México.
+
+GAPI se dedica a la comercialización de equipos y componentes para automatización industrial. Con más de 20 años de experiencia, su equipo de ingenieros y especialistas brinda soporte técnico, configuración, capacitación, proyectos especiales, mantenimiento y suministro estratégico. Atiende a las industrias de manufactura, empaque, alimentos y bebidas y automotriz.
+
+- Teléfono: +52 (871) 752 6246
+- WhatsApp: https://wa.me/528717526246
+- Correo: ventas@gapi.mx
+- Dirección: Av. Sistemas Eléctricos Rda 504, Vía Láctea, Torre 58, San Luis Potosí, S.L.P., México, C.P. 78395
+- Horario: lunes a viernes, 8:00 a 18:00. Soporte técnico 24/7.
+
+## Páginas principales
+
+- [Inicio](https://gapi.mx/): productos de alta rotación, productos especiales y beneficios
+- [Nosotros](https://gapi.mx/about.php): quiénes somos, misión, visión, valores, industrias y servicios
+- [Productos](https://gapi.mx/equipos.php): catálogo de productos FESTO
+- [Contacto](https://gapi.mx/contacto.php): cotizaciones, asesoría técnica y ubicación
+
+## Productos FESTO
+
+- [Cilindros neumáticos](https://gapi.mx/fichas.php?cat=cilindros-neumaticos): cilindros DSNU y DNC
+- [Ejes eléctricos](https://gapi.mx/fichas.php?cat=ejes-electricos): ejes y sistemas cartesianos
+- [Preparación del aire](https://gapi.mx/fichas.php?cat=preparacion-del-aire): unidades FRL
+- [Válvulas MFH](https://gapi.mx/fichas.php?cat=valvulas-mfh)
+- [Electroválvulas VUVG](https://gapi.mx/fichas.php?cat=electrovalvulas-vuvg)
+- [Generadores de vacío](https://gapi.mx/fichas.php?cat=generadores-de-vacio)
+- [Ventosas](https://gapi.mx/fichas.php?cat=ventosas)
+- [Sensores](https://gapi.mx/fichas.php?cat=sensores): sensores magnéticos y sensórica avanzada
+- [Multiplicadores de presión](https://gapi.mx/fichas.php?cat=multiplicadores-de-presion)
