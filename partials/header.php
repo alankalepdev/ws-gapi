@@ -8,6 +8,7 @@ $nav = [
 	'index'    => ['./',           'Inicio'],
 	'about'    => ['about.php',    'Nosotros'],
 	'equipos'  => ['equipos.php',  'Productos'],
+	'cursos'   => ['cursos.php',   'Cursos'],
 	'contacto' => ['contacto.php', 'Contacto'],
 ];
 ?>
@@ -46,7 +47,11 @@ $nav = [
 							<a class="responsive-menu-toggle" href="#" aria-label="Abrir menú"><i class="icon-menu-fine"></i></a>
 						</div>
 						<div class="gapi-header-cta">
-							<a class="gapi-btn gapi-btn-primary" href="<?= e(wa('Hola GAPI, quiero solicitar una cotización.')) ?>" target="_blank" rel="noopener"><?= icon('whatsapp') ?> Cotiza por WhatsApp</a>
+							<?php if (($page_id ?? '') === 'cursos'): $login = $site['cursos_login'] ?? ''; ?>
+								<a class="gapi-btn gapi-btn-navy" href="<?= e($login ?: wa('Hola GAPI, quiero acceder a mis cursos.')) ?>"<?= $login ? '' : ' target="_blank" rel="noopener"' ?>><?= icon('user') ?> Mi aprendizaje</a>
+							<?php else: ?>
+								<a class="gapi-btn gapi-btn-primary" href="<?= e(wa('Hola GAPI, quiero solicitar una cotización.')) ?>" target="_blank" rel="noopener"><?= icon('whatsapp') ?> Cotiza por WhatsApp</a>
+							<?php endif; ?>
 						</div>
 					</div>
 				</div>

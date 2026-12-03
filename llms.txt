@@ -15,6 +15,7 @@ GAPI se dedica a la comercialización de equipos y componentes para automatizaci
 - [Inicio](https://gapi.mx/): productos de alta rotación, productos especiales y beneficios
 - [Nosotros](https://gapi.mx/about.php): quiénes somos, misión, visión, valores, industrias y servicios
 - [Productos](https://gapi.mx/equipos.php): catálogo de productos FESTO
+- [Cursos](https://gapi.mx/cursos.php): formación técnica en línea (neumática, electroneumática, sensores); cursos gratuitos y de pago
 - [Contacto](https://gapi.mx/contacto.php): cotizaciones, asesoría técnica y ubicación
 
 ## Productos FESTO

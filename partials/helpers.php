@@ -69,6 +69,9 @@ if (!function_exists('icon')) {
 			'check'    => '<path d="M20 6 9 17l-5-5"/>',
 			'external' => '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
 			'navigation' => '<path d="M3 11 22 2l-9 19-2-8-8-2z"/>',
+			'play-monitor' => '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M1.5 19.5h21"/><path d="m10 7.5 4.5 2.5-4.5 2.5z"/>',
+			'list'     => '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h.01M7 12h.01M7 16h.01"/><path d="M10.5 8H17M10.5 12H17M10.5 16H17"/>',
+			'graduation' => '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
 			'globe'    => '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
 		];
 		if ($name === 'whatsapp') {

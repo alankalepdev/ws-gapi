@@ -13,6 +13,7 @@ $lastmod = fn(string $file): string => date('Y-m-d', @filemtime(__DIR__ . '/' . 
 $urls = [
 	['loc' => $base . '/',              'file' => 'index.php',     'priority' => '1.0'],
 	['loc' => $base . '/equipos.php',   'file' => 'equipos.php',   'priority' => '0.9'],
+	['loc' => $base . '/cursos.php',    'file' => 'cursos.php',    'priority' => '0.8'],
 	['loc' => $base . '/about.php',     'file' => 'about.php',     'priority' => '0.7'],
 	['loc' => $base . '/contacto.php',  'file' => 'contacto.php',  'priority' => '0.8'],
 ];

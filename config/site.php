@@ -41,6 +41,10 @@ return [
 	'hours_display' => 'Lunes a Viernes: 8:00 a.m. – 6:00 p.m.',
 	'support'       => 'Soporte técnico 24/7',
 
+	// Cursos: URL de la plataforma de aprendizaje (botón «Mi aprendizaje»).
+	// Vacío = el botón abre WhatsApp para solicitar acceso.
+	'cursos_login'  => '',
+
 	// Redes sociales: agregar las URLs cuando existan, p. ej.
 	// 'facebook' => 'https://facebook.com/...', 'linkedin' => 'https://linkedin.com/company/...'
 	'social'      => [],

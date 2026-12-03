@@ -21,6 +21,7 @@ $addr = $site['address'];
 			<p class="gapi-footer-lead">Especialistas en equipos y soluciones para la automatización industrial</p>
 			<div class="gapi-footer-pills">
 				<a href="about.php"><?= icon('users') ?> Nosotros</a>
+				<a href="cursos.php"><?= icon('graduation') ?> Cursos</a>
 				<a href="contacto.php#mensaje"><?= icon('file') ?> Cotizar</a>
 				<a href="contacto.php"><?= icon('phone') ?> Contacto</a>
 			</div>
