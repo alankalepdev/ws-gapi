@@ -162,6 +162,18 @@ img { max-width: 100%; }
 .gapi-prod-tile span { display: block; color: var(--g-navy); font-weight: 800; font-size: 14px; letter-spacing: .3px; text-transform: uppercase; line-height: 1.25; margin-top: 8px; }
 .gapi-prod-tile span::before { content: ''; display: block; width: 26px; height: 4px; border-radius: 4px; background: var(--g-sky); margin: 0 auto 10px; }
 
+/* Slide tipo banner: imagen 16:9 diseñada + texto sobre la zona blanca izquierda */
+.gapi-slide--banner { display: block; position: relative; min-height: 0; aspect-ratio: 16 / 9; background: #fff; overflow: hidden; }
+.gapi-slide-banner-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.gapi-slide--banner .gapi-slide-panel { position: absolute; left: 0; top: 15.5%; bottom: 15.5%; width: 31%; background: none; border: 0; color: var(--g-navy); padding: 0 1.5vw 0 max(24px, 3.2vw); }
+.gapi-slide--banner .gapi-slide-panel::before { display: none; }
+.gapi-slide--banner .gapi-slide-tag { color: var(--g-blue); font-size: clamp(11px, .85vw, 13px); margin-bottom: 10px; }
+.gapi-slide--banner .gapi-slide-title { color: var(--g-navy) !important; font-size: clamp(24px, 2.3vw, 38px); margin-bottom: 14px; hyphens: manual; overflow-wrap: normal; }
+.gapi-slide--banner .gapi-slide-title span { color: var(--g-blue); }
+.gapi-slide--banner .gapi-slide-desc { color: #3B4A66 !important; font-size: clamp(14px, 1.05vw, 17px); margin-bottom: clamp(16px, 1.8vw, 28px); }
+.gapi-slide--banner .gapi-slide-btns { gap: 10px; max-width: 300px; }
+.gapi-slide--banner .gapi-slide-btns .gapi-btn { padding: clamp(11px, 1vw, 16px) 20px; font-size: clamp(14px, 1.05vw, 17px); }
+
 /* Controles del slider */
 .gapi-hero .swiper-pagination { bottom: 16px !important; }
 .gapi-hero .swiper-pagination-bullet { width: 10px; height: 10px; background: var(--g-navy); opacity: .25; }
@@ -171,10 +183,10 @@ img { max-width: 100%; }
 .gapi-hero .swiper-button-prev { left: calc(min(34%, 100%) + 0px); display: none; }
 .gapi-hero .slider-progress { position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: var(--g-sky); z-index: 5; }
 @keyframes gapiUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
-.swiper-slide-active .gapi-slide-panel .gapi-slide-anim { animation: gapiUp .7s ease both; }
-.swiper-slide-active .gapi-slide-panel .gapi-slide-anim:nth-child(2) { animation-delay: .08s; }
-.swiper-slide-active .gapi-slide-panel .gapi-slide-anim:nth-child(3) { animation-delay: .16s; }
-.swiper-slide-active .gapi-slide-panel .gapi-slide-anim:nth-child(4) { animation-delay: .24s; }
+.gapi-slide-panel .gapi-slide-anim { animation: gapiUp .7s ease both; }
+.gapi-slide-panel .gapi-slide-anim:nth-child(2) { animation-delay: .08s; }
+.gapi-slide-panel .gapi-slide-anim:nth-child(3) { animation-delay: .16s; }
+.gapi-slide-panel .gapi-slide-anim:nth-child(4) { animation-delay: .24s; }
 @media (prefers-reduced-motion: reduce) { .gapi-slide-anim { animation: none !important; } }
 
 @media only screen and (max-width: 1239px) {
@@ -190,6 +202,12 @@ img { max-width: 100%; }
 	.gapi-prod-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
 	.gapi-prod-grid .gapi-prod-tile:nth-child(n+7) { display: none; }
 	.gapi-hero .swiper-button-next, .gapi-hero .swiper-button-prev { display: none; }
+}
+@media only screen and (max-width: 991px) {
+	.gapi-slide--banner { aspect-ratio: auto; display: flex; flex-direction: column; }
+	.gapi-slide-banner-img { position: static; aspect-ratio: 16 / 9; height: auto; }
+	.gapi-slide--banner .gapi-slide-panel { position: relative; inset: auto; width: auto; padding: 28px 24px 52px; }
+	.gapi-slide--banner .gapi-slide-btns { max-width: none; }
 }
 @media only screen and (max-width: 560px) {
 	.gapi-slide-btns .gapi-btn { width: 100%; font-size: 16px; }
@@ -414,6 +432,7 @@ a.gapi-contact-item:hover { transform: translateX(4px); box-shadow: var(--g-shad
 
 /* Ubicación + mapa + WhatsApp */
 .gapi-location { display: grid; grid-template-columns: 2fr 1fr; gap: 22px; }
+.gapi-map-stack { display: grid; gap: 22px; }
 .gapi-map-card { display: grid; grid-template-columns: 0.9fr 1.1fr; background: #fff; border: 1px solid #E1E8F3; border-radius: 18px; overflow: hidden; box-shadow: var(--g-shadow); }
 .gapi-map-info { padding: 30px; }
 .gapi-map-info h3 { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; margin: 0 0 10px; }
@@ -501,9 +520,9 @@ a.gapi-contact-item:hover { transform: translateX(4px); box-shadow: var(--g-shad
 
 /* ---------- Footer ---------- */
 .gapi-footer { background: linear-gradient(180deg, #0A2463 0%, #0A1F4D 100%) !important; color: rgba(255,255,255,.82); padding: 0 !important; }
-.gapi-footer-grid { display: grid; grid-template-columns: 1.3fr .8fr 1fr 1.3fr; gap: 40px; padding-top: 56px; padding-bottom: 44px; }
+.gapi-footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1.3fr; gap: 40px; padding-top: 56px; padding-bottom: 44px; }
 .gapi-footer-grid > div + div { border-left: 1px solid rgba(255,255,255,.14); padding-left: 32px; }
-.gapi-footer-logo img { width: 190px; background: #fff; border-radius: 12px; padding: 10px 14px; }
+.gapi-footer-logo img { width: 220px; height: auto; background: #fff; border-radius: 12px; padding: 12px 16px; }
 .gapi-footer p { color: rgba(255,255,255,.8) !important; font-size: 15px; line-height: 1.6; margin: 18px 0; }
 .gapi-footer-festo { display: inline-flex; align-items: center; gap: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 8px 14px; }
 .gapi-footer-festo span { font-size: 12px; color: rgba(255,255,255,.75); font-weight: 600; }
@@ -515,6 +534,13 @@ a.gapi-contact-item:hover { transform: translateX(4px); box-shadow: var(--g-shad
 .gapi-footer a:hover { color: var(--g-sky) !important; }
 .gapi-footer-contact li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.5; }
 .gapi-footer-contact .ico { margin-top: 3px; font-size: 17px; color: var(--g-sky); }
+.gapi-footer-contact small { font-size: 13px; color: rgba(255,255,255,.6); }
+.gapi-footer .gapi-footer-lead { text-transform: uppercase; font-size: 13px; letter-spacing: .02em; margin: 0 0 18px; }
+.gapi-footer-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.gapi-footer-pills a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.06); font-weight: 700; font-size: 14px; transition: background .2s, border-color .2s; }
+.gapi-footer-pills a:hover { background: rgba(255,255,255,.14); border-color: var(--g-sky); }
+.gapi-footer-pills .ico { font-size: 16px; color: var(--g-sky); }
+.gapi-footer .gapi-footer-cta { margin-top: 18px; border-radius: 999px; padding: 13px 22px; color: #fff !important; }
 .gapi-footer-social { display: flex; gap: 10px; margin-top: 18px; }
 .gapi-footer-social a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px; }
 .gapi-footer-copy { border-top: 1px solid rgba(255,255,255,.12); padding: 20px 0; font-size: 13.5px; }
@@ -522,7 +548,7 @@ a.gapi-contact-item:hover { transform: translateX(4px); box-shadow: var(--g-shad
 .gapi-footer #back_to_top { position: fixed; right: 24px; bottom: 96px; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: var(--g-navy) !important; display: flex; align-items: center; justify-content: center; box-shadow: var(--g-shadow); z-index: 40; margin: 0; }
 .gapi-wa-float { position: fixed; right: 20px; bottom: 24px; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff !important; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(37,211,102,.45); z-index: 40; font-size: 30px; transition: transform .2s; }
 .gapi-wa-float:hover { transform: scale(1.08); }
-@media only screen and (max-width: 991px) { .gapi-footer-grid { grid-template-columns: 1fr 1fr; } .gapi-footer-grid > div:nth-child(3) { border-left: 0; padding-left: 0; } }
+@media only screen and (max-width: 991px) { .gapi-footer-grid { grid-template-columns: 1fr 1fr; } .gapi-footer-grid > .gapi-footer-brand { grid-column: 1 / -1; } .gapi-footer-grid > div:nth-child(2) { border-left: 0; padding-left: 0; } }
 @media only screen and (max-width: 560px) { .gapi-footer-grid { grid-template-columns: 1fr; gap: 28px; } .gapi-footer-grid > div + div { border-left: 0; padding-left: 0; } }
 
 /* Utilidades */

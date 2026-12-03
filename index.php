@@ -6,22 +6,7 @@ $page_description = 'GAPI, Comercializadora de Equipos Automáticos y Distribuid
 $page_body_class  = 'home ' . require __DIR__ . '/partials/body-class.php';
 $page_id          = 'index';
 $page_header_extra = '';
-$page_extra_js    = <<<'JS'
-<script>
-(function () {
-	var progressEl = document.getElementById('sliderProgress');
-	new Swiper('#gapiHeroSwiper', {
-		loop: true, speed: 800, effect: 'fade', fadeEffect: { crossFade: true }, autoHeight: false,
-		autoplay: { delay: 7000, disableOnInteraction: false, pauseOnMouseEnter: true },
-		pagination: { el: '#gapiHeroSwiper .swiper-pagination', clickable: true },
-		navigation: { nextEl: '#gapiHeroSwiper .swiper-button-next', prevEl: '#gapiHeroSwiper .swiper-button-prev' },
-		on: {
-			autoplayTimeLeft: function (s, time, progress) { if (progressEl) progressEl.style.width = ((1 - progress) * 100) + '%'; }
-		}
-	});
-})();
-</script>
-JS;
+$page_extra_js    = '';
 
 // Productos destacados del Inicio (enlazan al detalle o al catálogo)
 $alta_rotacion = [

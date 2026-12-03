@@ -83,14 +83,24 @@ require 'partials/head.php';
 					</div>
 
 					<div class="gapi-location" style="margin-top:32px">
-						<div class="gapi-map-card">
-							<div class="gapi-map-info">
-								<h3><?= icon('map-pin') ?> Nuestra ubicación</h3>
-								<p>Visítanos en nuestras oficinas o escríbenos para agendar una cita.</p>
-								<address><?= e($addr['street']) ?>,<br><?= e($addr['locality'] . ', ' . $addr['region']) ?>, México, C.P. <?= e($addr['postal']) ?></address>
-								<a class="gapi-btn gapi-btn-outline gapi-btn-sm" href="<?= e($site['map_url']) ?>" target="_blank" rel="noopener"><?= icon('navigation') ?> Cómo llegar</a>
+						<div class="gapi-map-stack">
+							<div class="gapi-map-card">
+								<div class="gapi-map-info">
+									<h3><?= icon('map-pin') ?> Sucursal San Luis Potosí</h3>
+									<p>Visítanos en nuestras oficinas o escríbenos para agendar una cita.</p>
+									<address><?= e($addr['street']) ?>,<br><?= e($addr['locality'] . ', ' . $addr['region']) ?>, México, C.P. <?= e($addr['postal']) ?></address>
+									<a class="gapi-btn gapi-btn-outline gapi-btn-sm" href="<?= e($site['map_url']) ?>" target="_blank" rel="noopener"><?= icon('navigation') ?> Cómo llegar</a>
+								</div>
+								<iframe src="<?= e($site['map_embed']) ?>" title="Mapa de la sucursal San Luis Potosí de GAPI" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 							</div>
-							<iframe src="<?= e($site['map_embed']) ?>" title="Mapa de ubicación de GAPI" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+							<div class="gapi-map-card">
+								<div class="gapi-map-info">
+									<h3><?= icon('map-pin') ?> Sucursal Ciudad de México</h3>
+									<p>También te atendemos en nuestra sucursal de la zona metropolitana de la Ciudad de México.</p>
+									<a class="gapi-btn gapi-btn-outline gapi-btn-sm" href="<?= e($site['map_url_cdmx']) ?>" target="_blank" rel="noopener"><?= icon('navigation') ?> Cómo llegar</a>
+								</div>
+								<iframe src="<?= e($site['map_embed_cdmx']) ?>" title="Mapa de la sucursal Ciudad de México de GAPI" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+							</div>
 						</div>
 						<div class="gapi-wa-card">
 							<div class="gapi-wa-card-head">

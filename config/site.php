@@ -32,8 +32,10 @@ return [
 		'postal'   => '78395',
 		'country'  => 'MX',
 	],
-	'map_url'     => 'https://maps.app.goo.gl/bgD3bLbNjMHm17Rc8',
-	'map_embed'   => 'https://www.google.com/maps?q=Av.+Sistemas+El%C3%A9ctricos+504,+San+Luis+Potos%C3%AD,+S.L.P.,+78395&output=embed',
+	'map_url'     => 'https://maps.app.goo.gl/77ENN6uiBuazjXWS9',
+	'map_url_cdmx' => 'https://maps.app.goo.gl/eDy2HdeNyyNHWiNx5', // Sucursal Ciudad de México
+	'map_embed_cdmx' => 'https://www.google.com/maps?q=19.641994,-99.18478&z=16&output=embed',
+	'map_embed'   => 'https://www.google.com/maps?q=22.131946,-100.9218684&z=16&output=embed',
 
 	'hours'         => ['days' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens' => '08:00', 'closes' => '18:00'],
 	'hours_display' => 'Lunes a Viernes: 8:00 a.m. – 6:00 p.m.',
